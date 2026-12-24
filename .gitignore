@@ -24,6 +24,8 @@ frontend/.vite/
 # Claude Code local settings
 .claude/.playwright-mcp/
 .claude/agent-memory/
+.claude/settings.local.json
+.claude/worktrees/
 
 # Git worktrees
 .worktrees/
